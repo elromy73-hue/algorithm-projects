@@ -1,0 +1,9 @@
+Math101
+Math201: Math101
+Prog101
+DataStruct: Prog101
+Algo: DataStruct, Math201
+Databases: DataStruct
+OS: DataStruct
+AI: Algo, Math201
+Networks: OS
